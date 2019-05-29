@@ -1,3 +1,0 @@
-The healthcare industry generates huge amounts of data about every patient but accessing, managing, and interpreting that data is critical to creating actionable insights for better care and efficiency. Clinical trends also play a role in the rise of big data in healthcare. These data is amassed from numerous sources including electronic health records (EHRs), medical imaging, genomic sequencing, payor records, pharmaceutical research, wearables, and medical devices, to name a few. It is available in extraordinarily high volume; it moves at high velocity and spans the health industry’s massive digital universe; and, because it derives from many sources it is highly variable in structure and unstructure format.
-
-
